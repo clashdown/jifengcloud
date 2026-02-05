@@ -2,13 +2,13 @@
 
 下面是最新地址：
 
-永久官网：[http://jifengcloud.net](https://c.jichangs.com/node1)
+永久官网：[http://jifengcloud.net](https://c.jichangs.com/jifeng)
 
-地址1：[https://jif44.net](https://c.jichangs.com/node1)
+地址1：[https://jif44.net](https://c.jichangs.com/jifeng)
 
-地址2：[https://jfdog.net](https://c.jichangs.com/node1)
+地址2：[https://jfdog.net](https://c.jichangs.com/jifeng)
 
-地址3：[https://jfcat.net](https://c.jichangs.com/node1)
+地址3：[https://jfcat.net](https://c.jichangs.com/jifeng)
 
 ---
 
@@ -30,7 +30,7 @@
 
 疾风云最新优惠码
 
-疾风云2025包年6.9折优惠代码（长期有效）：[jf2025](https://c.jichangs.com/node1)
+疾风云2025包年6.9折优惠代码（长期有效）：[jf2025](https://c.jichangs.com/jifeng)
 
 ## 疾风云特色优势
 
@@ -53,7 +53,7 @@
 |年付|¥119.88|¥191.88|¥311.88|¥431.88|¥599.88|¥1151.88|
 |两年付|¥239.76|¥383.76|¥623.76|¥863.76|¥1199.76|¥2303.76|
 
-[![疾风云套餐价格](0_jifeng_20240604_222128.png)](https://c.jichangs.com/node1)
+[![疾风云套餐价格](0_jifeng_20240604_222128.png)](https://c.jichangs.com/jifeng)
 
 ---
 
